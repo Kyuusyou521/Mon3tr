@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purchase - Kaisla Bakery</title>
+    <meta name="description" content="Today's bake at Kaisla Bakery: sourdough, rye, pulla and seed loaf with prices, weights and allergens, plus the pre-order form.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="page">
+        <a class="site-name" href="index.html">Kaisla Bakery</a>
+        <nav>
+            <ul>
+                <li><a href="purchase.html">Purchase</a></li>
+                <li><a href="workshop.html">Workshop</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="zh-purchase.html" lang="zh-Hans">中文</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="page">
+
+        <p class="crumb"><a href="index.html">Home</a> › Purchase</p>
+
+        <h1>Today's bake</h1>
+
+        <p>Everything on this page was in the oven before seven. The list is updated
+           every morning at 7:00 and the weights are approximate, because every loaf
+           is shaped by hand.</p>
+
+        <!-- ================= THE LIST ================= -->
+        <h2>On the shelf now</h2>
+
+        <ul>
+            <li>
+                <img src="round.jpg"
+                     alt="A round country sourdough loaf cut open, showing large air pockets">
+                <strong>Country sourdough</strong> - <span class="price">8,50 &euro;</span>
+                <p class="meta">800 g · baked 05:20 · 14 left · wheat, rye</p>
+            </li>
+            <li>
+                <img src="rye.jpg"
+                     alt="A dark rye loaf with one slice cut away, resting on a wooden board">
+                <strong>Dark rye</strong> - <span class="price">7,90 &euro;</span>
+                <p class="meta">900 g · baked 05:45 · 9 left · rye, barley malt</p>
+            </li>
+            <li>
+                <img src="pulla.jpg"
+                     alt="Three braided cinnamon buns with pearl sugar on a wooden tray">
+                <strong>Pulla, three buns</strong> - <span class="price">6,50 &euro;</span>
+                <p class="meta">pack of 3 · baked 06:10 · 20 left · wheat, milk, egg</p>
+            </li>
+            <li>
+                <img src="hero.jpg"
+                     alt="Loaves lined up on the counter, one shelf already empty">
+                <strong>Seed loaf</strong> - <span class="price">9,20 &euro;</span>
+                <p class="meta">700 g · next bake on Thursday · <strong>Sold out today</strong></p>
+            </li>
+        </ul>
+
+        <!-- ================= PRICES AND ALLERGENS ================= -->
+        <h2>Prices and allergens at a glance</h2>
+
+        <table>
+            <tr>
+                <th>Product</th>
+                <th>Weight</th>
+                <th>Price</th>
+                <th>Contains</th>
+                <th>Today</th>
+            </tr>
+            <tr>
+                <td>Country sourdough</td>
+                <td>800 g</td>
+                <td>8,50 &euro;</td>
+                <td>Wheat, rye</td>
+                <td>Available</td>
+            </tr>
+            <tr>
+                <td>Dark rye</td>
+                <td>900 g</td>
+                <td>7,90 &euro;</td>
+                <td>Rye, barley malt</td>
+                <td>Available</td>
+            </tr>
+            <tr>
+                <td>Pulla, three buns</td>
+                <td>pack of 3</td>
+                <td>6,50 &euro;</td>
+                <td>Wheat, milk, egg</td>
+                <td>Available</td>
+            </tr>
+            <tr>
+                <td>Seed loaf</td>
+                <td>700 g</td>
+                <td>9,20 &euro;</td>
+                <td>Wheat, sesame, sunflower seed</td>
+                <td>Sold out</td>
+            </tr>
+        </table>
+
+        <p class="meta">All prices include VAT 14 %. Last update 10.12.2026 at 7:00.</p>
+
+        <h2>Allergens and ingredients</h2>
+
+        <p>Every loaf is made from four things: flour, water, salt and the starter we call Kaisla.
+           Nothing else goes in, so the list is short.</p>
+
+        <ul>
+            <li><strong>Wheat</strong> - country sourdough, pulla, seed loaf</li>
+            <li><strong>Rye</strong> - dark rye, country sourdough</li>
+            <li><strong>Barley malt</strong> - dark rye, for colour</li>
+            <li><strong>Milk and egg</strong> - pulla only</li>
+            <li><strong>Sesame</strong> - seed loaf crust</li>
+        </ul>
+
+        <p>The flour is organic and stone ground, from a mill in Järvenpää. The starter is wheat
+           based and fed twice a day, so no loaf is completely gluten free. We bake in one small
+           room, so traces of sesame can appear in any product: tell us at the counter and we pack
+           your bread separately.</p>
+
+        <!-- ================= PRE-ORDER FORM ================= -->
+        <h2>Pre-order and pickup</h2>
+
+        <p>No account needed. Three steps: choose what you want, choose a pickup time,
+           leave a name and a phone number. Payment is by link, MobilePay or cash at the counter.</p>
+
+        <p class="note"><strong>Course version:</strong> this form is a design demo.
+           A working basket, payment and confirmation need a server, which is outside HTML and CSS,
+           so nothing is sent when the button is pressed.</p>
+
+        <form>
+            <label for="name">Name for the bag</label>
+            <input id="name" name="name" type="text" required>
+
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" required>
+
+            <label for="item">What would you like?</label>
+            <select id="item" name="item">
+                <option>Country sourdough, 8,50 €</option>
+                <option>Dark rye, 7,90 €</option>
+                <option>Pulla, three buns, 6,50 €</option>
+            </select>
+
+            <label for="slot">Pickup time tomorrow</label>
+            <select id="slot" name="slot">
+                <option>8:00 - 9:00</option>
+                <option>9:00 - 10:00</option>
+                <option>10:00 - 11:00</option>
+            </select>
+
+            <label for="payment">Payment</label>
+            <select id="payment" name="payment">
+                <option>Payment link by text message</option>
+                <option>MobilePay at pickup</option>
+                <option>Cash at the counter</option>
+            </select>
+
+            <label for="note">Note for the baker (optional)</label>
+            <textarea id="note" name="note" rows="3"></textarea>
+
+            <p><button class="btn" type="submit">Send pre-order</button></p>
+        </form>
+
+        <p class="meta">Orders close at 16:00. Pickup is the next day between 8 and 11.
+           To change an order, call +358 40 123 4567 before 9:00.</p>
+
+    </div>
+</main>
+
+<footer>
+    <div class="page">
+        <p><strong>Kaisla Bakery</strong><br>
+           Harjtorpankatu 12, 00500 Helsinki<br>
+           +358 40 123 4567 · hello@kaislabakery.fi</p>
+
+        <ul>
+            <li><a href="purchase.html">Purchase</a></li>
+            <li><a href="workshop.html">Workshop</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="zh-purchase.html" lang="zh-Hans">中文版本</a></li>
+        </ul>
+
+        <p class="meta">© 2026 Kaisla Bakery. Student project DIG001T1AE. All prices include VAT 14 %.</p>
+    </div>
+</footer>
+
+</body>
+</html>
