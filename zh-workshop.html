@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>烘焙课 - Kaisla 面包坊</title>
+    <meta name="description" content="Kaisla 面包坊的周六烘焙课：日期、剩余名额、价格与预约表单。">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="page">
+        <a class="site-name" href="zh-index.html">Kaisla 面包坊</a>
+        <nav>
+            <ul>
+                <li><a href="zh-purchase.html">购买</a></li>
+                <li><a href="zh-workshop.html">烘焙课</a></li>
+                <li><a href="zh-about.html">关于我们</a></li>
+                <li><a href="workshop.html" lang="en">English</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="page">
+
+        <p class="crumb"><a href="zh-index.html">首页</a> › 烘焙课</p>
+
+        <h1>周六来和我们一起烤</h1>
+
+        <p>在烤箱旁边待四个小时，手臂上沾满面粉。你会带走两个面包、一份能继续养的老面，和一张印好的配方卡。</p>
+
+        <img src="workshop.jpg"
+             alt="面包师在撒了面粉的木桌上手工整形面团">
+
+        <h2>近期日期与剩余名额</h2>
+
+        <table>
+            <tr>
+                <th>日期</th>
+                <th>课程</th>
+                <th>时间</th>
+                <th>价格</th>
+                <th>剩余名额</th>
+            </tr>
+            <tr>
+                <td>2026 年 1 月 16 日（周六）</td>
+                <td>酸面团入门</td>
+                <td>9–13</td>
+                <td>398 元</td>
+                <td>10 个里剩 3 个</td>
+            </tr>
+            <tr>
+                <td>2026 年 1 月 23 日（周六）</td>
+                <td>芬兰黑麦</td>
+                <td>9–13</td>
+                <td>428 元</td>
+                <td>8 个里剩 6 个</td>
+            </tr>
+            <tr>
+                <td>2026 年 1 月 30 日（周六）</td>
+                <td>肉桂卷与上光</td>
+                <td>9:30–12:30</td>
+                <td>328 元</td>
+                <td>12 个里剩 9 个</td>
+            </tr>
+            <tr>
+                <td>2026 年 2 月 6 日（周六）</td>
+                <td>酸面团入门</td>
+                <td>9–13</td>
+                <td>398 元</td>
+                <td>已满</td>
+            </tr>
+        </table>
+
+        <p class="meta">价格含税。</p>
+
+        <h2>三门课程</h2>
+
+        <ul>
+            <li><strong>酸面团入门</strong> —— 搅拌、折叠、整形，还有决定一切的那件事：时间。398 元，4 小时，适合零基础。</li>
+            <li><strong>芬兰黑麦</strong> —— 深色、厚实、带酸味，用黑麦粉、大麦麦芽和高温烤箱。428 元，4 小时，有一点烘焙经验更好。</li>
+            <li><strong>肉桂卷与上光</strong> —— 编辫、小豆蔻、珍珠糖，还有让表面发亮的蛋液。328 元，3 小时，难度不限。</li>
+        </ul>
+
+        <h2>一个名额包含什么</h2>
+
+        <ul>
+            <li><strong>四个小时</strong>，周六 9:00–13:00</li>
+            <li><strong>班级人数</strong>：6 到 10 人，每张桌子一位面包师</li>
+            <li><strong>价格</strong>：每个名额 398 元，围裙和面粉包含在内</li>
+            <li><strong>带走</strong>：两个面包、200 克老面、一张配方卡</li>
+            <li><strong>请带</strong>：如果有围裙请带来，装面包的盒子，穿暖一点</li>
+        </ul>
+
+        <h2>预约名额</h2>
+
+        <p>预约可以通过电话或邮件：告诉我们日期和名额，我们会为你留到付款为止。</p>
+
+        <form>
+            <label for="ws-name">你的名字</label>
+            <input id="ws-name" name="ws-name" type="text" required>
+
+            <label for="ws-email">接收确认的邮箱</label>
+            <input id="ws-email" name="ws-email" type="email" required>
+
+            <label for="ws-date">选哪一天？</label>
+            <select id="ws-date" name="ws-date">
+                <option>1 月 16 日 - 酸面团入门</option>
+                <option>1 月 23 日 - 芬兰黑麦</option>
+                <option>1 月 30 日 - 肉桂卷与上光</option>
+            </select>
+
+            <label for="ws-seats">几个名额</label>
+            <input id="ws-seats" name="ws-seats" type="number" min="1" max="4" value="1">
+
+            <label for="ws-gift">是送人的礼物吗？</label>
+            <select id="ws-gift" name="ws-gift">
+                <option>不是，我自己来</option>
+                <option>是，请寄一张礼品卡</option>
+            </select>
+
+            <label for="ws-diet">过敏或饮食需求（可不填）</label>
+            <textarea id="ws-diet" name="ws-diet" rows="3"></textarea>
+
+            <p><button class="btn" type="submit">发送预约请求</button></p>
+        </form>
+
+        <h2>礼品卡</h2>
+
+        <p>一张礼品卡等于任意课程的一个名额，十二个月内有效。我们会把印刷卡装进纸信封寄出，如果日期很近，也可以直接发邮件码。</p>
+
+        <ul>
+            <li><strong>一个名额</strong> —— 398 元，任意课程</li>
+            <li><strong>两个名额</strong> —— 750 元，最常见的礼物</li>
+            <li><strong>寄送</strong> —— 2–3 天寄到，或当天发邮件码</li>
+        </ul>
+
+        <h2>烘焙课常见问题</h2>
+
+        <h3>我从来没烤过面包，可以来吗？</h3>
+        <p>可以。酸面团入门和肉桂卷都是从零开始，没有人会被赶出去。</p>
+
+        <h3>临时来不了怎么办？</h3>
+        <p>提前两天告诉我们，可以换到别的日期。两天之内只能把名额让给等候名单上的人。</p>
+
+        <h3>教室方便进出吗？</h3>
+        <p>教室和店面在同一层，门宽 90 厘米，门槛很低。其中一张工作台可以调低。</p>
+
+        <p>还有问题？请致电 +86 138 0013 8000，或写信到 kaislabakery@163.com。</p>
+
+    </div>
+</main>
+
+<footer>
+    <div class="page">
+        <p><strong>Kaisla 面包坊</strong><br>
+           成都市锦江区桂花巷 12 号（610021）<br>
+           +86 138 0013 8000 · kaislabakery@163.com</p>
+
+        <ul>
+            <li><a href="zh-purchase.html">购买</a></li>
+            <li><a href="zh-workshop.html">烘焙课</a></li>
+            <li><a href="zh-about.html">关于我们</a></li>
+            <li><a href="workshop.html" lang="en">English version</a></li>
+        </ul>
+
+        <p class="meta">© 2026 Kaisla 面包坊。所有价格含税。</p>
+    </div>
+</footer>
+
+</body>
+</html>

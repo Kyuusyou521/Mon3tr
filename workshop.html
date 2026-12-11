@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop - Kaisla Bakery</title>
+    <meta name="description" content="Saturday baking workshops at Kaisla Bakery in Jinjiang: dates, seats left, prices and the booking form.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="page">
+        <a class="site-name" href="index.html">Kaisla Bakery</a>
+        <nav>
+            <ul>
+                <li><a href="purchase.html">Purchase</a></li>
+                <li><a href="workshop.html">Workshop</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="zh-workshop.html" lang="zh-Hans">中文</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="page">
+
+        <p class="crumb"><a href="index.html">Home</a> › Workshop</p>
+
+        <h1>Bake with us on a Saturday</h1>
+
+        <p>Four hours beside the oven, flour up to the elbows. You leave with two loaves,
+           the starter to keep them coming, and a printed recipe card.</p>
+
+        <img src="workshop.jpg"
+             alt="A baker shaping a round of dough by hand on a flour-dusted wooden table">
+
+        <h2>Upcoming dates and seats left</h2>
+
+        <table>
+            <tr>
+                <th>Date</th>
+                <th>Course</th>
+                <th>Time</th>
+                <th>Price</th>
+                <th>Seats left</th>
+            </tr>
+            <tr>
+                <td>Sat 16.1.2026</td>
+                <td>Sourdough basics</td>
+                <td>9-13</td>
+                <td>¥398</td>
+                <td>3 of 10</td>
+            </tr>
+            <tr>
+                <td>Sat 23.1.2026</td>
+                <td>Finnish rye</td>
+                <td>9-13</td>
+                <td>¥428</td>
+                <td>6 of 8</td>
+            </tr>
+            <tr>
+                <td>Sat 30.1.2026</td>
+                <td>Pulla and glazing</td>
+                <td>9:30-12:30</td>
+                <td>¥328</td>
+                <td>9 of 12</td>
+            </tr>
+            <tr>
+                <td>Sat 6.2.2026</td>
+                <td>Sourdough basics</td>
+                <td>9-13</td>
+                <td>¥398</td>
+                <td>Full</td>
+            </tr>
+        </table>
+
+        <p class="meta">Prices include tax.</p>
+
+        <h2>The three courses</h2>
+
+        <ul>
+            <li><strong>Sourdough basics</strong> - mixing, folding, shaping and the one thing that
+                decides everything: timing. ¥398, 4 hours, for beginners.</li>
+            <li><strong>Finnish rye</strong> - dark, dense and sour, with rye flour, barley malt and a
+                hot oven. ¥428, 4 hours, some baking experience helps.</li>
+            <li><strong>Pulla and glazing</strong> - braiding, cardamom, pearl sugar and the egg wash
+                that makes the shine. ¥328, 3 hours, all levels.</li>
+        </ul>
+
+        <h2>What a seat includes</h2>
+
+        <ul>
+            <li><strong>Four hours</strong>, 9:00-13:00 on one Saturday</li>
+            <li><strong>Group size</strong>: 6 to 10 people, one baker per table</li>
+            <li><strong>Price</strong>: ¥398 per seat, apron and flour included</li>
+            <li><strong>You take home</strong>: two loaves, 200 g of starter, a recipe card</li>
+            <li><strong>Bring</strong>: an apron if you have one, a box for the bread, warm clothes</li>
+        </ul>
+
+        <h2>Book a seat</h2>
+
+        <p>Bookings are taken by phone or by e-mail: tell us the date and the number of seats,
+           and we keep them for you.</p>
+
+        <form>
+            <label for="ws-name">Your name</label>
+            <input id="ws-name" name="ws-name" type="text" required>
+
+            <label for="ws-email">E-mail for the confirmation</label>
+            <input id="ws-email" name="ws-email" type="email" required>
+
+            <label for="ws-date">Which date?</label>
+            <select id="ws-date" name="ws-date">
+                <option>Sat 16.1.2026 - Sourdough basics</option>
+                <option>Sat 23.1.2026 - Finnish rye</option>
+                <option>Sat 30.1.2026 - Pulla and glazing</option>
+            </select>
+
+            <label for="ws-seats">Number of seats</label>
+            <input id="ws-seats" name="ws-seats" type="number" min="1" max="4" value="1">
+
+            <label for="ws-gift">Is this a gift?</label>
+            <select id="ws-gift" name="ws-gift">
+                <option>No, I am coming myself</option>
+                <option>Yes, please send a gift card</option>
+            </select>
+
+            <label for="ws-diet">Allergies or dietary needs (optional)</label>
+            <textarea id="ws-diet" name="ws-diet" rows="3"></textarea>
+
+            <p><button class="btn" type="submit">Send booking request</button></p>
+        </form>
+
+        <h2>Gift cards</h2>
+
+        <p>A gift card is one seat in any course, valid for twelve months. We post a printed card
+           in a paper envelope, or send a code by e-mail if the date is close.</p>
+
+        <ul>
+            <li><strong>One seat</strong> - ¥398, any course</li>
+            <li><strong>Two seats</strong> - ¥750, the usual gift</li>
+            <li><strong>Delivery</strong> - posted in 2-3 days, or an e-mail code the same day</li>
+        </ul>
+
+        <h2>Workshop questions</h2>
+
+        <h3>Do I need to have baked before?</h3>
+        <p>No. Sourdough basics and pulla start from nothing. Nobody is turned away.</p>
+
+        <h3>What if I cannot come?</h3>
+        <p>Tell us two days before and you can move to another date. Inside two days we can only
+           give the seat to someone on the waiting list.</p>
+
+        <h3>Is the room accessible?</h3>
+        <p>The workshop room is on the same level as the shop, with a 90 cm door and a low threshold.
+           One of the work tables can be lowered.</p>
+
+        <p>Still unsure? Call +86 138 0013 8000 or write to kaislabakery@163.com.</p>
+
+    </div>
+</main>
+
+<footer>
+    <div class="page">
+        <p><strong>Kaisla Bakery</strong><br>
+           12 Guihua Lane, Jinjiang District, Chengdu 610021, China<br>
+           +86 138 0013 8000 · kaislabakery@163.com</p>
+
+        <ul>
+            <li><a href="purchase.html">Purchase</a></li>
+            <li><a href="workshop.html">Workshop</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="zh-workshop.html" lang="zh-Hans">中文版本</a></li>
+        </ul>
+
+        <p class="meta">© 2026 Kaisla Bakery. All prices include tax.</p>
+    </div>
+</footer>
+
+</body>
+</html>
